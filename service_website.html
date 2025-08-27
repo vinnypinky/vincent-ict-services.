@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vincent ICT Services</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f9ff;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #004080, #0066cc);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      position: relative;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+    }
+    header p {
+      margin-top: .7rem;
+      font-size: 1.2rem;
+    }
+    nav {
+      background: #004080;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffdd00;
+    }
+    section {
+      padding: 4rem 10%;
+    }
+    h2 {
+      color: #004080;
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+    .service-box {
+      background: white;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: 0.3s;
+    }
+    .service-box:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    .service-box i {
+      font-size: 3rem;
+      color: #0066cc;
+      margin-bottom: 1rem;
+    }
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      justify-content: center;
+    }
+    .about img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    .contact-info {
+      text-align: center;
+      font-size: 1.1rem;
+    }
+    .contact-info p {
+      margin: .8rem 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #0066cc;
+      color: white;
+      padding: .8rem 1.5rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #004d99;
+    }
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      margin-top: 3rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Vincent ICT Services</h1>
+    <p>Your One-Stop Solution for CVs, ICT Support & Portfolio Management</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="services">
+    <h2>My Services</h2>
+    <div class="services">
+      <div class="service-box">
+        <i class="ri-file-text-line"></i>
+        <h3>CV Creation</h3>
+        <p>Professional, modern CVs tailored to your career goals.</p>
+      </div>
+      <div class="service-box">
+        <i class="ri-folder-2-line"></i>
+        <h3>File Management</h3>
+        <p>Organizing, formatting, and setting up cloud storage for your documents.</p>
+      </div>
+      <div class="service-box">
+        <i class="ri-briefcase-line"></i>
+        <h3>Portfolio Maintenance</h3>
+        <p>Keep your portfolio updated, neat, and professionally designed.</p>
+      </div>
+      <div class="service-box">
+        <i class="ri-computer-line"></i>
+        <h3>Software Installation</h3>
+        <p>Setup of Windows, Office, antivirus, and other essential software.</p>
+      </div>
+      <div class="service-box">
+        <i class="ri-tools-line"></i>
+        <h3>Troubleshooting</h3>
+        <p>Fixing computer errors, performance issues, and network problems.</p>
+      </div>
+      <div class="service-box">
+        <i class="ri-graduation-cap-line"></i>
+        <h3>Gnomio LMS Creation</h3>
+        <p>Setup and customization of Moodle (Gnomio) for schools and projects.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about">
+      <img src="https://via.placeholder.com/200" alt="Vincent Photo">
+      <p>
+        My name is <strong>Vincent Muuo Ngao</strong>, an ICT student at International TTC Kitengela.
+        I am passionate about technology and helping people through professional CV creation, ICT support,
+        and digital portfolio management. My goal is to provide reliable and efficient services to individuals,
+        businesses, and institutions.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-info">
+      <p>📞 Phone: <a href="tel:+254742322540">0742322540</a></p>
+      <p>📧 Email: <a href="mailto:vincentmuuo386@gmail.com">vincentmuuo386@gmail.com</a></p>
+      <p>💬 WhatsApp: <a href="https://wa.me/254742322540" target="_blank">Chat with me</a></p>
+    </div>
+    <div style="text-align:center; margin-top:1.5rem;">
+      <a class="btn" href="mailto:vincentmuuo386@gmail.com">Hire Me Now</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Vincent ICT Services. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
